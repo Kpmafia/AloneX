@@ -10,4 +10,3 @@ py-tgcalls~=2.3.3
 py-yt-search~=0.7.5
 python-dotenv~=1.2.3
 yt-dlp[default]>=2026.8.19
-static-ffmpeg>=3.0
