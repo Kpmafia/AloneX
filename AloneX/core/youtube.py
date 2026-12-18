@@ -8,8 +8,7 @@ import aiohttp
 import yt_dlp
 from py_yt import Playlist, VideosSearch
 
-from AloneX import config, db, logger, userbot
-from AloneX.core.soundcloud import SoundCloudFallback
+from AloneX import config, db, logger, userbot 
 from AloneX.helpers import Track, utils
 
 API_URL = os.environ.get("SHRUTI_API_URL", "")
@@ -445,4 +444,4 @@ class YouTube:
             if not result and not video:
                 result = await self.soundcloud.fetch(vid)
             return result
-# from AloneX.core.soundcloud import SoundCloudFallback
+
